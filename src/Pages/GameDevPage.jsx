@@ -32,7 +32,7 @@ function GameDevPage()
                                     <p>
                                         This is the third of three prototype iterations in Unity Engine (HDRP) done solo during my time with GIMM at Boise State University. 
                                         This project features VFX, <a href="https://www.photonengine.com/pun" target='_blank'>PUN 2</a> multiplayer matchmaking, player stats, 
-                                        combat & health systems, locomotion systems, level design, and more. Stay tuned! As I work on this project more content will be here.
+                                        combat & health systems, physics, locomotion systems, level design, and more. 
                                         <br />
                                         <br />
                                         <a href='https://github.com/havenfricke/Open-World-RPG-Prototype' target='_blank'>First Iteration Repository Link</a><br />
