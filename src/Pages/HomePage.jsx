@@ -10,7 +10,6 @@ function HomePage()
 
   return (
     <section className="home-page">
-      <div className="home-profile-img"></div>
       <div className="home-banner">
         <h1>Haven Fricke</h1>
         <hr />
