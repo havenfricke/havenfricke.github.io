@@ -207,13 +207,13 @@ function GameDevPage()
                                         and to progress my individual capability in an industry I care very much about. 
                                         <br />
                                         <br />
-                                        <a href='https://github.com/havenfricke/Engine' target='_blank'>Github Repository Link</a><br />
+                                        <a href='https://github.com/havenfricke/Graphics_Application' target='_blank'>Github Repository Link</a><br />
                                     </p>
                                 </div>
                                 <div>
                                     <div className='row'>
                                         <MarkdownFile
-                                        src="https://raw.githubusercontent.com/havenfricke/Engine/refs/heads/master/README.md"
+                                        src="https://github.com/havenfricke/Graphics_Application/blob/master/README.md"
                                         className="modal-markdown"
                                         />
                                     </div>
